@@ -1,6 +1,7 @@
-@import './styles/shell.css';
-@import './styles/tables.css';
-@import './styles/forms.css';
-@import './accounts/accounts.css';
-@import './halo-ui/halo-ui.css';
-@import './styles/responsive.css';
+@import '../shared/styles.css' layer(halo-plugins.release-hub);
+@import './styles/shell.css' layer(halo-plugins.release-hub);
+@import './styles/tables.css' layer(halo-plugins.release-hub);
+@import './styles/forms.css' layer(halo-plugins.release-hub);
+@import './accounts/accounts.css' layer(halo-plugins.release-hub);
+@import './halo-ui/halo-ui.css' layer(halo-plugins.release-hub);
+@import './styles/responsive.css' layer(halo-plugins.release-hub);

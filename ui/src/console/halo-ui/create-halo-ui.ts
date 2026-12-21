@@ -1,5 +1,5 @@
 import { createVNode, h, render, type AppContext, type Component } from 'vue'
-import { VModal, IconClose } from '@halo-dev/components'
+import { VModal } from '@halo-dev/components'
 import type { HaloSecretOptions, HaloUi } from './types'
 
 /** Reuse the Console's registered FormKit inputs and providers from the Svelte UI. */
@@ -33,35 +33,18 @@ export function createHaloUi(context: AppContext, formkit: Component | string): 
         VModal,
         {
           title: options.title,
+          ariaLabel: options.title,
           width: options.width,
           mountToBody: true,
           centered: true,
           bodyClass: ['p-0'],
           class: 'rh-root rh-admin-modal',
-          'aria-label': options.title,
           layerClosable: false,
-          onKeyupCapture: (event: KeyboardEvent) => {
-            if (event.key === 'Escape' && options.closeDisabled()) event.stopPropagation()
-          },
+          closeLabel: '关闭弹窗',
+          beforeClose: () => !options.closeDisabled(),
           onClose: options.close,
         },
         {
-          header: () =>
-            h('div', { class: 'rh-halo-modal-header' }, [
-              h('span', { class: 'modal-header-title' }, options.title),
-              h(
-                'button',
-                {
-                  class: 'rh-icon-button',
-                  type: 'button',
-                  'aria-label': '关闭弹窗',
-                  onClick: () => {
-                    if (!options.closeDisabled()) options.close()
-                  },
-                },
-                [h(IconClose)],
-              ),
-            ]),
           default: () =>
             h('div', { class: 'rh-halo-modal-body' }, [
               options.description

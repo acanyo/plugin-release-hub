@@ -1,15 +1,8 @@
 .rh-root.rh-admin-modal {
   background: transparent;
 }
-.rh-halo-modal-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  gap: 16px;
-}
 .rh-halo-modal-body {
-  padding: 0 24px 24px;
+  padding: 16px 24px 24px;
 }
 .rh-halo-modal-description {
   margin: 0 0 20px !important;
@@ -32,6 +25,6 @@
 }
 @media (max-width: 560px) {
   .rh-halo-modal-body {
-    padding: 0 20px 20px;
+    padding: 14px 20px 20px;
   }
 }

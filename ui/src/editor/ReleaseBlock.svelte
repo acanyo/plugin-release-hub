@@ -5,7 +5,6 @@
     import { errorMessage } from '../shared/format'
     import type { EmbedOptions } from '../shared/embed-options'
     import logoUrl from '../../../src/main/resources/logo.svg'
-    import '../shared/styles.css'
     import './editor.css'
 
     let {

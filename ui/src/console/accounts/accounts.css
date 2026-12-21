@@ -29,7 +29,7 @@
 }
 .rh-repository-list {
   border: 1px solid var(--rh-line);
-  border-radius: 10px;
+  border-radius: var(--rh-radius-md);
   overflow: hidden;
 }
 .rh-repository-choice {
@@ -43,7 +43,7 @@
   border-top: 1px solid var(--rh-line);
 }
 .rh-repository-choice:hover {
-  background: var(--rh-soft);
+  background: var(--rh-hover);
 }
 .rh-repository-choice:has(input:checked) {
   background: var(--rh-accent-soft);

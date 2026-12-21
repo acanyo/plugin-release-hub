@@ -32,7 +32,7 @@
   gap: 18px;
   padding: 15px 16px;
   border: 1px solid var(--rh-line);
-  border-radius: 10px;
+  border-radius: var(--rh-radius-md);
   cursor: pointer;
 }
 .rh-toggle-row strong {
@@ -53,7 +53,7 @@
   height: 20px;
   flex-shrink: 0;
   border-radius: 20px;
-  background: var(--rh-line);
+  background: var(--ui-color-surface-fill, var(--rh-line));
   cursor: pointer;
 }
 .rh-toggle-row input:before {
@@ -63,16 +63,16 @@
   left: 3px;
   width: 14px;
   height: 14px;
-  background: #fff;
+  background: var(--rh-bg);
   border-radius: 50%;
-  box-shadow: 0 1px 3px #0002;
+  box-shadow: var(--rh-shadow-sm);
 }
 .rh-toggle-row input:checked {
-  background: var(--rh-fg);
+  background: var(--rh-primary-bg);
 }
 .rh-toggle-row input:checked:before {
   left: 17px;
-  background: var(--rh-bg);
+  background: var(--rh-primary-fg);
 }
 .rh-toggle-row + .rh-toggle-row {
   margin-top: 10px;
@@ -80,7 +80,7 @@
 .rh-project-picker {
   border: 1px solid var(--rh-line);
   padding: 12px 16px;
-  border-radius: 10px;
+  border-radius: var(--rh-radius-md);
   margin: 18px 0;
 }
 .rh-project-picker legend {
@@ -97,12 +97,12 @@
 }
 .rh-spinning {
   display: inline-flex;
-  animation: rh-spin 1s linear infinite;
+  animation: release-hub-spin 1s linear infinite;
 }
 .rh-root .rh-danger-button {
-  background: var(--rh-danger);
-  border-color: var(--rh-danger);
-  color: #fff;
+  background: var(--rh-danger-solid);
+  border-color: var(--rh-danger-solid);
+  color: var(--rh-danger-fg);
 }
 .rh-log-message {
   display: block;

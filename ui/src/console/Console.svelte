@@ -17,7 +17,6 @@
     import Subscriptions from './Subscriptions.svelte'
     import Logs from './Logs.svelte'
     import Icon from '../shared/Icon.svelte'
-    import '../shared/styles.css'
     import './console.css'
 
     let { axios, haloUi }: { axios: AxiosInstance; haloUi: HaloUi } = $props()

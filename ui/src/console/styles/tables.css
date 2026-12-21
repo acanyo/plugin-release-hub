@@ -1,6 +1,6 @@
 .rh-table-frame {
   border: 1px solid var(--rh-line);
-  border-radius: 12px;
+  border-radius: var(--rh-radius-lg);
   overflow: hidden;
   background: var(--rh-bg);
 }
@@ -29,8 +29,8 @@
   flex-wrap: wrap;
 }
 .rh-table-filters select {
-  border: 1px solid var(--rh-line);
-  border-radius: 8px;
+  border: 1px solid var(--rh-input-border);
+  border-radius: var(--rh-radius-md);
   min-height: 35px;
   padding: 6px 27px 6px 10px;
   background: var(--rh-bg);
@@ -44,8 +44,8 @@
   min-height: 35px;
   padding: 0 10px;
   color: var(--rh-muted);
-  border: 1px solid var(--rh-line);
-  border-radius: 8px;
+  border: 1px solid var(--rh-input-border);
+  border-radius: var(--rh-radius-md);
   background: var(--rh-bg);
 }
 .rh-console-search input {
@@ -62,7 +62,7 @@
   color: var(--rh-faint);
 }
 .rh-console-search:focus-within {
-  border-color: var(--rh-muted);
+  border-color: var(--rh-ring);
 }
 .rh-table-scroll {
   overflow-x: auto;
@@ -76,7 +76,7 @@
 .rh-table th {
   height: 44px;
   padding: 10px 18px;
-  background: color-mix(in srgb, var(--rh-soft) 65%, var(--rh-bg));
+  background: var(--rh-soft);
   color: var(--rh-muted);
   text-align: left;
   font-size: 12px;
@@ -93,7 +93,7 @@
   border-bottom: 0;
 }
 .rh-table tbody tr:hover {
-  background: color-mix(in srgb, var(--rh-soft) 48%, var(--rh-bg));
+  background: var(--rh-hover);
 }
 .rh-table strong {
   font-weight: 550;
@@ -131,9 +131,9 @@
   flex-shrink: 0;
   width: 40px;
   height: 40px;
-  border-radius: 10px;
+  border-radius: var(--rh-radius-md);
   border: 1px solid var(--rh-line);
-  background: var(--rh-bg);
+  background: var(--rh-soft);
   color: var(--rh-muted);
 }
 .rh-platform {
@@ -170,7 +170,7 @@
   gap: 6px;
   padding: 7px 9px;
   min-height: 32px;
-  border-radius: 8px;
+  border-radius: var(--rh-radius-md);
   font-size: 12px;
 }
 .rh-row-button:not(:disabled):hover {
